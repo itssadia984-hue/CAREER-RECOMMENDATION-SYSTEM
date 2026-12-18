@@ -1,0 +1,48 @@
+/* 
+style.css
+
+This file contains small custom styles for the Streamlit app.
+It keeps the interface clean, readable, and professional without
+making the design complicated.
+*/
+
+.main {
+    background-color: #f7f9fc;
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1100px;
+}
+
+h1, h2, h3 {
+    color: #1f3b5b;
+}
+
+.stButton > button {
+    background-color: #2c6fb2;
+    color: white;
+    border-radius: 8px;
+    border: none;
+    padding: 0.6rem 1rem;
+    font-weight: 600;
+}
+
+.stButton > button:hover {
+    background-color: #1f5a96;
+    color: white;
+}
+
+.report-box {
+    background-color: #ffffff;
+    padding: 1rem 1.2rem;
+    border-radius: 10px;
+    border: 1px solid #dbe5f1;
+    margin-bottom: 1rem;
+}
+
+.small-note {
+    color: #4f5f70;
+    font-size: 0.95rem;
+}
