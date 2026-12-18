@@ -24,11 +24,18 @@ from modules.report import show_student_report, show_download_button
 
 
 def load_css():
-    """Load simple CSS styling from the assets folder."""
-    css_file = open("assets/style.css", "r", encoding="utf-8")
-    css_content = css_file.read()
-    css_file.close()
-    st.markdown("<style>" + css_content + "</style>", unsafe_allow_html=True)
+    from pathlib import Path
+
+    base_dir = Path(__file__).resolve().parent
+    css_path = base_dir / "assets" / "style.css"
+
+    with open(css_path, "r", encoding="utf-8") as css_file:
+        css_content = css_file.read()
+
+    st.markdown(
+        "<style>" + css_content + "</style>",
+        unsafe_allow_html=True
+    )
 
 
 def initialize_session_state():
